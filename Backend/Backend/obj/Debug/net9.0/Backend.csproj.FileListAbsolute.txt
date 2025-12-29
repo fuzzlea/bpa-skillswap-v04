@@ -20,12 +20,6 @@
 /Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/staticwebassets.build.json
 /Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/staticwebassets.development.json
 /Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/staticwebassets.build.endpoints.json
-/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/staticwebassets/msbuild.Backend.Microsoft.AspNetCore.StaticWebAssets.props
-/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/staticwebassets/msbuild.Backend.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
-/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/staticwebassets/msbuild.build.Backend.props
-/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.Backend.props
-/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.Backend.props
-/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/staticwebassets.pack.json
 /Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/Backend.csproj.Up2Date
 /Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/Backend.dll
 /Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/refint/Backend.dll
@@ -139,3 +133,9 @@
 /Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
 /Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
 /Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/staticwebassets.build.json.cache
+/Users/aj/Documents/GitHub/bpa-skillswap-v04/Backend/Backend/obj/Debug/net9.0/swae.build.ex.cache
